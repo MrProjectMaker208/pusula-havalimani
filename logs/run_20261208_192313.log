@@ -1,0 +1,205 @@
+
+==============================================================================
+Pusula Havalimanı İşletmeleri A.Ş. — Ajanik Kriz Masası | Senaryo: Sis Gecesi
+==============================================================================
+Tarih/saat: 2026-12-08 19:23:13
+
+EKİP:
+  - Genel Müdür (CEO)                    Defne Yalçın       [Üst yönetim ve strateji]  model=gemini:gemini-3.5-flash-lite
+  - Veri Analisti                        Kerem Aydın        [Bilişim, veri ve ürün]  model=groq:openai/gpt-oss-120b
+  - Operasyon Kontrol Merkezi Şefi       Selin Koç          [Operasyon, üretim, lojistik ve sektörel]  model=groq:openai/gpt-oss-120b
+  - Hukuk ve Mevzuat Uyum Uzmanı         Av. Murat Ersoy    [Finans, hukuk ve insan kaynakları]  model=gemini:gemini-3.5-flash-lite
+  - Mali İşler Müdürü                    Zeynep Arslan      [Finans, hukuk ve insan kaynakları]  model=groq:openai/gpt-oss-120b
+  - Yolcu Deneyimi ve İletişim Müdürü    Elif Demir         [Satış, pazarlama ve müşteri ilişkileri]  model=gemini:gemini-3.5-flash-lite
+
+OLAY: Yoğun sis. Pist görüş mesafesi (RVR) 150 metreye düştü; iniş ve kalkış minimumlarının altında. Meteoroloji, sisin yaklaşık 3 saat sürmesini bekliyor.
+ŞİKAYET: N. Aksoy (72 yaşında), MRT214 Berlin yolcusu (Martı Havayolları): "Tekerlekli sandalye yardımı için 40 dakika bekledim, kimse gelmedi. Şimdi de uçağım ertelendi, ilaçlarım bagajda. Bu rezalet için tazminat istiyorum ve bu gece ne olacağını bilmek istiyorum."
+
+==============================================================================
+ADIM 1 | Genel Müdür (CEO) görev dağıtıyor  (gemini:gemini-3.5-flash-lite)
+==============================================================================
+Özet: Yoğun sis nedeniyle pist görüş mesafesi 150 metreye düşmüş olup, 72 yaşındaki bir yolcu bagajındaki ilaçlarına erişemediği ve tekerlekli sandalye hizmeti alamadığı yönünde şikayette bulunmuştur.   (9.8 sn)
+  -> veri_analisti: Sisin tahmini bitiş süresi ve etkilenecek toplam uçuş sayısını raporla.
+  -> operasyon_sefi: Pist kapanış süresince havayollarıyla koordinasyon sağlayarak bekleyen uçakların durumunu yönet.
+  -> hukuk_uyum: Yolcu şikayeti kapsamındaki haklar ve sorumluluklarımız açısından mevzuata uygunluk değerlendirmesi yap.
+  -> mali_isler: Kriz süresince acil ihtiyaçlar için ayrılan bütçe kalemlerini ve limitlerini kontrol et.
+  -> yolcu_deneyimi: MRT214 sefer sayılı yolcu N. Aksoy'a acilen ulaşıp tekerlekli sandalye ve ilaç bagajı krizini çöz.
+
+==============================================================================
+ADIM 2 | Veri Analisti — Kerem Aydın  (groq:openai/gpt-oss-120b)
+==============================================================================
+Görev: Sisin tahmini bitiş süresi ve etkilenecek toplam uçuş sayısını raporla.
+--- Etki analizi (1.9 sn) ---
+Kod     | Yön    | Nokta            | Plan  | Yeni  | Gecikme | Yolcu
+--------+--------+------------------+-------+-------+---------+------
+MRT214  | kalkis | Berlin (BER)     | 21:55 | 00:40 |  165 dk |   168
+MRT621  | inis   | Amsterdam (AMS)  | 22:05 | 00:46 |  161 dk |   154
+LDS402  | kalkis | Ankara (ESB)     | 22:10 | 00:52 |  162 dk |   142
+PYZ771  | kalkis | Dubai (DXB)      | 22:35 | 00:58 |  143 dk |   186
+LDS233  | inis   | Trabzon (TZX)    | 22:50 | 01:04 |  134 dk |   133
+MRT118  | kalkis | İzmir (ADB)      | 23:05 | 01:10 |  125 dk |   121
+PYZ880  | inis   | Bakü (GYD)       | 23:30 | 01:16 |  106 dk |   162
+LDS958  | kalkis | Londra (STN)     | 23:40 | 01:22 |  102 dk |   179
+PYZ305  | kalkis | Antalya (AYT)    | 00:20 | 01:28 |   68 dk |    97
+MRT409  | inis   | Diyarbakır (DIY) | 00:45 | 01:34 |   49 dk |   118
+ÖZET SAYILAR: 10 uçuş (6 kalkış, 4 iniş), 3 havayolu, 1460 yolcu; tekerlekli sandalye 13, bebek 21, refakatsiz çocuk 4; pist açılışı 00:40.
+
+**Özet**  
+- Pist açılış tahmini: **00:40**  
+- Etkilenen toplam uçuş sayısı: **10**  
+- Ortalama gecikme: **122 dk**  
+
+**En riskli 3 nokta**  
+1. Pist açılışının 00:40’da gerçekleşmesi, tüm gecikmeli uçuşların aynı pistte beklemesi nedeniyle yer sıkışıklığı riski oluşturuyor.  
+2. En uzun gecikme **165 dk** (MRT214) – mürettebatın hizmet süresi sınırlarını aşma ve sonraki programı etkileme riski yüksek.  
+3. En kalabalık uçuş **179 yolcu** (LDS958) – yüksek yolcu yoğunluğu, gecikme ve konfor kaybı şikayetlerini artırabilir.  
+
+**Diğer birimler için not**  
+- **Operasyon:** Pist açılışına kadar tüm taksi ve park pozisyonlarını önceliklendirin, acil iniş haklarını yeniden dağıtın.  
+- **Hukuk:** Mürettebatın dinlenme süresi ve yolcu tazminat hakları açısından gecikme süresini belgeleyin.  
+- **İletişim:** Yolculara ve havayollarına gecikme süresi ve tahmini pist açılış zamanı hakkında anlık, çok kanallı bilgilendirme yapın.
+
+==============================================================================
+ADIM 3 | Operasyon Kontrol Merkezi Şefi — Selin Koç  (groq:openai/gpt-oss-120b)
+==============================================================================
+Görev: Pist kapanış süresince havayollarıyla koordinasyon sağlayarak bekleyen uçakların durumunu yönet.
+Okuduğu birimler: veri_analisti
+--- Operasyon planı (3.7 sn) ---
+**Pist kapalıyken (şimdi – 00:40)**  
+21:40 – 22:40 : Taksi‑park alanı → Tüm bekleyen uçakları “Holding‑Park‑A” yönlendir. Sorumlu: **Yer Hizmetleri‑Takım 1**.  
+22:40 – 23:40 : “Aciliyet‑İniş” haklarını yeniden dağıt, acil iniş talebi olan 22:05‑AMS ve 22:50‑TZX’yi öncelik listesine ekle. Sorumlu: **Operasyon‑Kontrol‑Ekibi 2**.  
+23:40 – 00:40 : Havayolu istasyon şefleriyle (MRT, LDS, PYZ) “Gate‑Değişim” ve “Yolcu Konaklama” planını teyit et, tüm yolculara gecikme bildirimi gönder. Sorumlu: **İletişim‑Merkezi 3**.
+
+**Pist açılınca (00:40 – 01:40)** – *İniş önce*  
+
+| Saat | Tip | Uçuş | Kapı | Sorumlu |
+|------|-----|------|------|----------|
+|00:46|İniş|MRT621 AMS|A1|Yer‑Hizmet A|
+|01:04|İniş|LDS233 TZX|A3|Yer‑Hizmet B|
+|01:16|İniş|PYZ880 GYD|A5|Yer‑Hizmet C|
+|01:34|İniş|MRT409 DIY|A2|Yer‑Hizmet A|
+
+*Sonra kalkış*  
+
+00:40 MRT214 BER → A1 | 00:52 LDS402 ESB → A3 | 00:58 PYZ771 DXB → A5 | 01:10 MRT118 ADB → A2 | 01:22 LDS958 STN → A4 | 01:28 PYZ305 AYT → A6.  
+Sorumlu: **Push‑Back‑Ekip 1** (her uçuş için 1 teknisyen).
+
+**PRM ve hassas yolcular**  
+- **Tekerlekli sandalye 13**: Gate‑A1, A3, A5’de “PRM‑Konsol” (2 personel) hazır, ramp‑açma 5 dk önceden.  
+- **Bebek 21**: Aile‑asistan (2 kişi) her gate’de, bebek‑karyola ve ek bagaj önceliği.  
+- **Refakatsiz çocuk 4**: “Uçuş‑Gözetim” ekibi (2 personel) çocuk‑escort ile gate‑A2 ve A4’de beklet, güvenlik kontrolü ayrı.
+
+**Ek kaynak talebi**  
+- Personel: Taksi‑Yöneticisi 4, Park‑Koordinatör 2, Push‑Back Teknisyen 6, PRM‑Konsol 2, Çocuk‑Escort 2, İletişim‑Destek 3.  
+- Ekipman: Mobil taksi‑barikat 2, Push‑Back tug 3, PRM‑rampa‑rulolar 2.  
+
+Toplam: **19 personel + 7 ekipman**.  (Mali İşler onayı talep edilir.)
+
+==============================================================================
+ADIM 4 | Hukuk ve Mevzuat Uyum Uzmanı — Av. Murat Ersoy  (gemini:gemini-3.5-flash-lite)
+==============================================================================
+Görev: Yolcu şikayeti kapsamındaki haklar ve sorumluluklarımız açısından mevzuata uygunluk değerlendirmesi yap.
+Okuduğu birimler: veri_analisti
+--- Mevzuat değerlendirmesi (1.9 sn) ---
+**Olayın niteliği**
+Pist görüş mesafesinin (RVR) minimumların altına düşmesine neden olan yoğun sis, uçuşa uygun olmayan meteorolojik şartlar kapsamında olağanüstü hal sayılmaktadır.
+
+**Kimin yükümlülüğü ne?**
+- **Havayolu:** Nakdi tazminat, ikram, konaklama, bilet iadesi ve yeniden yönlendirme süreçleri (Doğrulanmalı: Havayolunun tüm önlemleri alıp almadığı).
+- **Havalimanı İşletmecisi:** Terminal içi hareket kısıtlı (PRM) yolcu yardımı hizmetleri.
+
+**Şikayet değerlendirmesi**
+- **Gecikme kısmı:** Hava muhalefeti (sis) nedeniyle oluşan gecikme ve olası nakdi tazminat talebi havayolunun sorumluluğundadır. Olağanüstü halde havayolu tüm önlemleri aldığını kanıtlarsa nakdi tazminat ödemez; ancak ikram ve gerekirse konaklama gibi devam eden yükümlülükleri sürer.
+- **Tekerlekli sandalye bekleme kısmı:** 72 yaşındaki yolcunun terminal içi tekerlekli sandalye yardımını 40 dakika bekletilmesi havalimanı işletmecisinin sorumluluk alanındadır ve hizmet aksaması yönünden incelenmelidir.
+
+**İletişim ekibi için kırmızı çizgiler**
+1. "Havalimanımız tazminat ödeyecektir" veya tazminat tutarı taahhüdünde bulunulması.
+2. Havayolu adına gecikme gerekçesi veya uçuş iptal/konaklama kararı açıklanması.
+3. Sis nedeniyle yaşanan gecikmeden havalimanının sorumlu olduğunun kabul edilmesi.
+
+==============================================================================
+ADIM 5 | Mali İşler Müdürü — Zeynep Arslan  (groq:openai/gpt-oss-120b)
+==============================================================================
+Görev: Kriz süresince acil ihtiyaçlar için ayrılan bütçe kalemlerini ve limitlerini kontrol et.
+Okuduğu birimler: operasyon_sefi
+--- Bütçe ve onay (2.2 sn) ---
+MALİYET TAHMİNİ (4 saat):
+- Personel fazla mesaisi: 62,400 TL
+- Battaniye / portatif yatak (bekleyen yolcuların %30'u): 120,600 TL
+- Su ve atıştırmalık (hassas yolcu aileleri, 3 kişi): 20,520 TL
+- Ek otobüs seferleri (6 sefer): 45,000 TL
+- Terminal ısıtma / aydınlatma: 16,800 TL
+TOPLAM: 265,320 TL
+ONAY: Tutar Mali İşler limitini (250,000 TL) aşıyor; Genel Müdür bütçe yetkisi dahilinde ONAYLANDI.
+
+**Mali özet**: Toplam 265.320 TL, Genel Müdür onayıyla kabul edildi.  
+
+**Vazgeçilmez kalemler**  
+- Personel fazla mesaisi (62.400 TL) – operasyon ve güvenlik için zorunlu.  
+- Ek otobüs seferleri (45.000 TL) – yolcu taşımak ve acil durum yönetimi için kritik.  
+- Terminal ısıtma / aydınlatma (16.800 TL) – konfor, ekipman çalışması ve güvenlik için elzem.  
+
+**Kısılabilecek kalemler**  
+- Battaniye / portatif yatak (120.600 TL) – sadece %30 yolcu, %50 azaltılabilir.  
+- Su ve atıştırmalık (20.520 TL) – 3 aileye yönelik, tamamen iptal edilebilir.  
+
+**Bir tasarruf önerisi**: Battaniye/portatif yatak harcamasını %50’ye düşürerek ~60.300 TL, su‑atıştırmalıkları iptal ederek 20.520 TL tasarruf; toplamda yaklaşık 80.800 TL (tahmini) azaltılabilir.
+
+==============================================================================
+ADIM 6 | Yolcu Deneyimi ve İletişim Müdürü — Elif Demir  (gemini:gemini-3.5-flash-lite)
+==============================================================================
+Görev: MRT214 sefer sayılı yolcu N. Aksoy'a acilen ulaşıp tekerlekli sandalye ve ilaç bagajı krizini çöz.
+Okuduğu birimler: veri_analisti, operasyon_sefi, hukuk_uyum
+--- Yolcu iletişimi ve şikayet yanıtı (6.6 sn) ---
+**1. Terminal anonsu**
+
+> Sayın yolcularımız, hava muhalefeti nedeniyle kalkışlar ve inişler gecikmelidir. Berlin seferi MRT214 dahil uçuşların tahmini pist açılış saati 00:40'tır. Anlayışınız için teşekkür ederiz.
+
+**Terminal Announcement (English)**
+
+> Dear passengers, due to adverse weather conditions, departures and arrivals are delayed. The estimated runway opening time for flights, including Martı Airlines flight MRT214 to Berlin, is 00:40. Thank you for your understanding.
+
+---
+
+**2. SMS**
+
+> Sayın N. Aksoy, MRT214 Berlin uçağınız hava muhalefeti nedeniyle ertelenmiştir; pistin 00:40’ta açılması planlanmaktadır. Tekerlekli sandalye gecikmesi için üzgünüz; PRM personelimiz en kısa sürede yanınızda olacaktır. Tazminat haklarınız için Martı Havayolları ile görüşmelisiniz.
+
+---
+
+**3. N. Aksoy'a kişisel yanıt**
+
+Değerli N. Aksoy, 
+
+Yaşadığınız bu zor durum ve tekerlekli sandalye hizmetinde yaşanan 40 dakikalık aksaklık için havalimanımız adına içtenlikle özür dilerim; bu bizim sorumluluğumuzdu. 
+
+Bu gece somut olarak şu adımlar atılacaktır: PRM-Konsol ekibimizden iki personelimiz en geç 15 dakika içinde bulunduğunuz noktaya gelerek size eşlik edecektir. Uçak altı bagajınızdaki ilaçlarınıza ulaşabilmeniz için Martı Havayolları yer hizmetleri ekibiyle hemen iletişime geçilerek bagajınıza güvenli erişiminiz sağlanacaktır. 
+
+Pistimizin tahmini olarak 00:40'ta açılması planlanmakta olup, Martı Havayolları MRT214 Berlin seferi bu saatten sonra kalkış yapacaktır. Yaşadığınız gecikme ve olası tazminat talebiniz için havalimanımız değil, taşıyıcı havayolu olan Martı Havayolları sorumludur; bu konudaki haklarınız için havayolu yetkilileriyle görüşmeniz gerekmektedir. 
+
+Sağlıklı ve güvenli bir yolculuk dilerim.
+
+==============================================================================
+ADIM 7 | Genel Müdür (CEO) karar veriyor  (gemini:gemini-3.5-flash-lite)
+==============================================================================
+--- Kriz kararı ve talimatlar (9.0 sn) ---
+**Durum (2 cümle)**
+Yoğun sis nedeniyle pist 00:40’a kadar kapalı olup 10 uçuş ve 1460 yolcu etkilenmiştir. PRM hizmetindeki aksama kabul edilmiş, havayolu tazminat sorumluluğu hukuka uygun şekilde ayrıştırılmıştır.
+
+**İlk 30 dakikanın 5 talimatı**
+1. Tüm bekleyen uçakları Holding-Park-A alanına yönlendirin. (Operasyon Şefi)
+2. PRM-Konsol ekibinden iki personeli N. Aksoy'a en geç 15 dakika içinde sevk edin. (Yolcu Deneyimi)
+3. Havayolu istasyon şefleriyle gate değişim ve konaklama planını teyit edin. (Operasyon Şefi)
+4. Yolculara tazminat sorumluluğunun havalimanına değil havayoluna ait olduğunu belirten metinle anlık bilgilendirme yapın. (Hukuk & İletişim)
+5. Battaniye ve yatak kalemini %50 düşürerek revize bütçe planını devreye alın. (Mali İşler)
+
+**Onaylanan bütçe**
+265,320 TL (Genel Müdür yetkisi dahilinde onaylanmıştır.)
+
+**Yarın sabah için iyileştirme kararı**
+Hava muhalefeti ve yoğunluk durumlarında PRM hizmet sürelerinin 20 dakikanın üzerine çıkmasını önleyecek ek acil durum personel rotasyonu planı sabah mesaisi başından itibaren devreye alınacaktır.
+
+==============================================================================
+KOŞU TAMAMLANDI
+==============================================================================
+Toplam mesaj: 6 | Günlük: run_20261208_192313.log

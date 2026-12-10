@@ -1,0 +1,45 @@
+{
+  "senaryo_adi": "Sis Gecesi",
+  "havalimani": "Marmara Kıyı Havalimanı (MKH)",
+  "olay": {
+    "kimlik": "MKH-2026-1212-01",
+    "tarih": "2026-12-12",
+    "baslangic": "21:40",
+    "aciklama": "Yoğun sis. Pist görüş mesafesi (RVR) 150 metreye düştü; iniş ve kalkış minimumlarının altında. Meteoroloji, sisin yaklaşık 3 saat sürmesini bekliyor.",
+    "tahmini_kapanis_dakika": 180,
+    "pist_acilinca_hareket_araligi_dakika": 6
+  },
+  "ucuslar": [
+    {"kod": "MRT214", "havayolu": "Martı Havayolları", "yon": "kalkis", "nokta": "Berlin (BER)", "planlanan": "21:55", "yolcu": 168, "hat": "dis", "mesafe_km": 2210, "tekerlekli_sandalye": 3, "bebek": 4, "refakatsiz_cocuk": 1},
+    {"kod": "LDS402", "havayolu": "Lodos Air", "yon": "kalkis", "nokta": "Ankara (ESB)", "planlanan": "22:10", "yolcu": 142, "hat": "ic", "mesafe_km": 360, "tekerlekli_sandalye": 1, "bebek": 2, "refakatsiz_cocuk": 0},
+    {"kod": "PYZ771", "havayolu": "Poyraz Jet", "yon": "kalkis", "nokta": "Dubai (DXB)", "planlanan": "22:35", "yolcu": 186, "hat": "dis", "mesafe_km": 3040, "tekerlekli_sandalye": 2, "bebek": 5, "refakatsiz_cocuk": 0},
+    {"kod": "MRT118", "havayolu": "Martı Havayolları", "yon": "kalkis", "nokta": "İzmir (ADB)", "planlanan": "23:05", "yolcu": 121, "hat": "ic", "mesafe_km": 330, "tekerlekli_sandalye": 0, "bebek": 1, "refakatsiz_cocuk": 2},
+    {"kod": "LDS958", "havayolu": "Lodos Air", "yon": "kalkis", "nokta": "Londra (STN)", "planlanan": "23:40", "yolcu": 179, "hat": "dis", "mesafe_km": 2510, "tekerlekli_sandalye": 2, "bebek": 3, "refakatsiz_cocuk": 0},
+    {"kod": "PYZ305", "havayolu": "Poyraz Jet", "yon": "kalkis", "nokta": "Antalya (AYT)", "planlanan": "00:20", "yolcu": 97, "hat": "ic", "mesafe_km": 480, "tekerlekli_sandalye": 1, "bebek": 0, "refakatsiz_cocuk": 0},
+    {"kod": "MRT621", "havayolu": "Martı Havayolları", "yon": "inis", "nokta": "Amsterdam (AMS)", "planlanan": "22:05", "yolcu": 154, "hat": "dis", "mesafe_km": 2220, "tekerlekli_sandalye": 1, "bebek": 2, "refakatsiz_cocuk": 0},
+    {"kod": "LDS233", "havayolu": "Lodos Air", "yon": "inis", "nokta": "Trabzon (TZX)", "planlanan": "22:50", "yolcu": 133, "hat": "ic", "mesafe_km": 900, "tekerlekli_sandalye": 0, "bebek": 1, "refakatsiz_cocuk": 0},
+    {"kod": "PYZ880", "havayolu": "Poyraz Jet", "yon": "inis", "nokta": "Bakü (GYD)", "planlanan": "23:30", "yolcu": 162, "hat": "dis", "mesafe_km": 1780, "tekerlekli_sandalye": 2, "bebek": 3, "refakatsiz_cocuk": 1},
+    {"kod": "MRT409", "havayolu": "Martı Havayolları", "yon": "inis", "nokta": "Diyarbakır (DIY)", "planlanan": "00:45", "yolcu": 118, "hat": "ic", "mesafe_km": 1050, "tekerlekli_sandalye": 1, "bebek": 0, "refakatsiz_cocuk": 0}
+  ],
+  "sikayet": {
+    "kanal": "Havalimanı web formu, 22:31",
+    "yolcu": "N. Aksoy (72 yaşında), MRT214 Berlin yolcusu (Martı Havayolları)",
+    "metin": "Tekerlekli sandalye yardımı için 40 dakika bekledim, kimse gelmedi. Şimdi de uçağım ertelendi, ilaçlarım bagajda. Bu rezalet için tazminat istiyorum ve bu gece ne olacağını bilmek istiyorum."
+  },
+  "birim_maliyetler_TL": {
+    "personel_fazla_mesai_saat": 650,
+    "ek_personel_sayisi": 24,
+    "battaniye_ve_portatif_yatak": 450,
+    "su_ve_atistirmalik_paketi": 180,
+    "ek_otobus_seferi": 7500,
+    "terminal_isitma_aydinlatma_saat": 4200
+  },
+  "mevzuat_ozeti": {
+    "kaynak": "SHGM, Havayolu ile Seyahat Eden Yolcuların Haklarına Dair Yönetmelik (SHY-YOLCU), 10 Aralık 2024 değişiklikleriyle",
+    "tazminat_tutarlari": "İç hat 100 Avro; dış hat 1500 km ve altı 250 Avro, 1500-3500 km 400 Avro, 3500 km üstü 600 Avro (Türk Lirası karşılığı).",
+    "olaganustu_hal": "Uçuşa uygun olmayan meteorolojik şartlar olağanüstü hal sayılır; havayolu tüm önlemleri aldığını kanıtlarsa nakdi tazminat ödemez.",
+    "devam_eden_yukumlulukler": "Olağanüstü halde de ikram, gerekirse konaklama, bilet iadesi veya yeniden yönlendirme yükümlülükleri sürer.",
+    "yukumlu_taraf": "Tazminat ve ikram yükümlülüğü uçuşu gerçekleştiren havayolu şirketine aittir; havalimanı işletmecisi değil.",
+    "hareket_kisitli_yolcu": "Hareket kısıtlı yolculara (PRM) terminal içi yardım havalimanı işletmecisinin hizmet sorumluluğundadır."
+  }
+}
