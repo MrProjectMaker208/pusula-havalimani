@@ -1,8 +1,8 @@
 # Pusula Havalimanı İşletmeleri A.Ş. — Ajanik Kriz Masası
 
 **YBS316 Nesne Yönelimli Programlama · Ajanik Şirket Ödevi**
-Öğrenci: `AD SOYAD` · No: `OGRENCI_NO` · Şube: `SUBE`
-Kaynak kod: bu ZIP dosyası · Video: `VIDEO_BAGLANTISI` *(video dosya olarak yüklendiyse bu satır silinebilir)*
+Öğrenci: `Hasbi Yusuf Esen` · No: `20250305502` · Şube: `2`
+GitHub:  https://github.com/MrProjectMaker208/pusula-havalimani · Video: `VIDEO_BAGLANTISI`
 
 Pusula, hayali **Marmara Kıyı Havalimanı'nı (MKH)** işleten bir şirkettir. Bir kriz anında (sis, pist kapanışı, yolcu şikayeti) altı yapay zekâ ajanı bir kriz masası gibi çalışır. Genel Müdür görevleri dağıtır. Birimler kendi işini yapıp birbirine mesaj bırakır. Sonunda Genel Müdür karar verir.
 
